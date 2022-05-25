@@ -3,13 +3,13 @@
  * Plugin Name: Web Server Information
  * Plugin URI: https://www.wpheka.com/product/php-information/
  * Description: The <code><strong>Web Server Information</strong></code> plugin allows you to check full information about your web server PHP/Mysql configurations including libraries, system type and OS version.
- * Version: 1.2
+ * Version: 1.3
  * Author: WPHEKA
  * Author URI: https://www.wpheka.com
  * Text Domain: wpheka-web-server-information
  * Domain Path: /languages/
  * Requires at least: 4.8
- * Tested up to: 5.9.3
+ * Tested up to: 6.0
  * License: GPLv3 or later
  *
  * @package   WPHEKA_Web_Server_Info
