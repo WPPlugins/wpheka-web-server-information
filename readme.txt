@@ -2,8 +2,8 @@
 Contributors: akshayaswaroop, wpheka
 Tags: server stats, server information, php, php info, server information, db information, database information, phpinfo, mysql, server info
 Requires at least: 4.8
-Tested up to: 6.0
-Stable tag: 1.3
+Tested up to: 6.3
+Stable tag: 1.4
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 Donate link: paypal.me/AKSHAYASWAROOP
@@ -49,6 +49,9 @@ If you enjoyed this plugin then please put a review, that will encourage me to b
 5. Server info in WP Admin footer.
 
 == Changelog ==
+
+= 1.4 - 2023-08-24 =
+* Enhancement - WordPress version 6.3 compatibility added.
 
 = 1.3 - 2022-05-25 =
 * Enhancement - WordPress version 6.0 compatibility added.
